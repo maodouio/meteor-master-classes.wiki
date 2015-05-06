@@ -71,3 +71,5 @@ deb-src http://mirrors.yun-idc.com/ubuntu/ trusty-backports main restricted univ
   - npm install bson
 * DEFAULT INSTALL DIR for node_module is
   - /opt/nodejs/lib/node_modules/
+* check port 80 
+  - netstat -lpnut
