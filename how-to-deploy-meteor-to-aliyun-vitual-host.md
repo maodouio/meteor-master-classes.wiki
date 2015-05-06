@@ -18,36 +18,41 @@ deb-src http://mirrors.yun-idc.com/ubuntu/ trusty-backports main restricted univ
 * sudo apt-get update -y
 * sudo apt-get upgrade -y 
 
-## install git
-* sudo apt-get install git
-
-## install curl
-* sudo apt-get install curl
-
-## clone wmzhai script to install phantomjs nodejs mongodbv3
-* git clone https://github.com/wmzhai/setup-meteor-machine
-* cd setup-meteor-machine/scripts/
-* ./install-phantomjs.sh && ./install-node.sh && ./install-mongodb.sh 
-
-## install meteor
-* curl https://install.meteor.com/ | sh
-
-## clone your project
-* git clone https://github.com/limingth/maodou.git
-* cd maodou 
-* meteor
-
 ## add A record in your DNS
 * A	weike.maodou.io	123.56.133.242	300	N/A	2015-05-05	EditDelete
 
 ## deploy method
 ### 1. If you just want to have a test on your server, simply forward 3000 to 80
+#### install curl
+* sudo apt-get install curl
+
+#### install meteor
+* curl https://install.meteor.com/ | sh
+
+#### clone your project
+* git clone https://github.com/limingth/maodou.git
+* cd maodou 
+* meteor
+
+#### forward 3000 to 80
 * sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 3000
   * http://snikt.net/blog/2012/11/18/howto-forward-port-3000-to-80/
 * test it
   * try http://weike.maodou.io
 
 ### 2. If you really want to deploy to your server and last for long
+
+#### install git
+* sudo apt-get install git
+
+#### clone wmzhai script to install phantomjs nodejs mongodbv3
+* git clone https://github.com/wmzhai/setup-meteor-machine
+* cd setup-meteor-machine/scripts/
+* ./install-phantomjs.sh 
+* ./install-node.sh 
+* ./install-mongodb.sh 
+
+#### use mup in your localhost
 * install mup
   - npm install -g mup
 * mup init
