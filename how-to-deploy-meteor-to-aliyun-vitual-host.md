@@ -1,9 +1,27 @@
+## 安装以后通过编辑/etc/apt/sources.list配置源
+```
+对于北京公网用户而言，经测试，最快的ubuntu镜像是http://mirrors.yun-idc.com/ubuntu/的镜像
+
+deb http://mirrors.yun-idc.com/ubuntu/ trusty main restricted universe multiverse
+deb http://mirrors.yun-idc.com/ubuntu/ trusty-security main restricted universe multiverse
+deb http://mirrors.yun-idc.com/ubuntu/ trusty-updates main restricted universe multiverse
+deb http://mirrors.yun-idc.com/ubuntu/ trusty-proposed main restricted universe multiverse
+deb http://mirrors.yun-idc.com/ubuntu/ trusty-backports main restricted universe multiverse
+deb-src http://mirrors.yun-idc.com/ubuntu/ trusty main restricted universe multiverse
+deb-src http://mirrors.yun-idc.com/ubuntu/ trusty-security main restricted universe multiverse
+deb-src http://mirrors.yun-idc.com/ubuntu/ trusty-updates main restricted universe multiverse
+deb-src http://mirrors.yun-idc.com/ubuntu/ trusty-proposed main restricted universe multiverse
+deb-src http://mirrors.yun-idc.com/ubuntu/ trusty-backports main restricted universe multiverse
+```
+
+## update
+* sudo apt-get update -y
+* sudo apt-get upgrade -y 
+
 ## install git
 * sudo apt-get install git
 
 ## install curl
-* sudo apt-get update -y
-* sudo apt-get upgrade -y 
 * sudo apt-get install curl
 
 ## clone wmzhai script to install phantomjs nodejs mongodbv3
