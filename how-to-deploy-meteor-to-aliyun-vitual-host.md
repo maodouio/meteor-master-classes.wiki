@@ -39,3 +39,10 @@
   - setup Environment on server
 * mup deploy
   - deploy the project to server
+
+* if you encounter an error about wait-for-mongo command not found
+  - npm install -g wait-for-mongo
+* if Failed to load c++ bson extension, using pure JS version
+  - npm install bson
+* DEFAULT INSTALL DIR for node_module is
+  - /opt/nodejs/lib/node_modules/
