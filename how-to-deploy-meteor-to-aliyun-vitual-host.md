@@ -1,7 +1,7 @@
 ## 安装以后通过编辑/etc/apt/sources.list配置源
-```
 对于北京公网用户而言，经测试，最快的ubuntu镜像是http://mirrors.yun-idc.com/ubuntu/的镜像
 
+```
 deb http://mirrors.yun-idc.com/ubuntu/ trusty main restricted universe multiverse
 deb http://mirrors.yun-idc.com/ubuntu/ trusty-security main restricted universe multiverse
 deb http://mirrors.yun-idc.com/ubuntu/ trusty-updates main restricted universe multiverse
@@ -14,7 +14,7 @@ deb-src http://mirrors.yun-idc.com/ubuntu/ trusty-proposed main restricted unive
 deb-src http://mirrors.yun-idc.com/ubuntu/ trusty-backports main restricted universe multiverse
 ```
 
-## update
+## update system
 * sudo apt-get update -y
 * sudo apt-get upgrade -y 
 
@@ -22,6 +22,7 @@ deb-src http://mirrors.yun-idc.com/ubuntu/ trusty-backports main restricted univ
 * A	weike.maodou.io	123.56.133.242	300	N/A	2015-05-05	EditDelete
 
 ## deploy method
+
 ### 1. If you just want to have a test on your server, simply forward 3000 to 80
 #### install curl
 * sudo apt-get install curl
@@ -63,6 +64,7 @@ deb-src http://mirrors.yun-idc.com/ubuntu/ trusty-backports main restricted univ
 * mup deploy
   - deploy the project to server
 
+#### tips
 * if you encounter an error about wait-for-mongo command not found
   - npm install -g wait-for-mongo
 * if Failed to load c++ bson extension, using pure JS version
