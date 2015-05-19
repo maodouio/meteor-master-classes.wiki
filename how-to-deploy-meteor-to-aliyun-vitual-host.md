@@ -1,5 +1,6 @@
 ## 安装以后通过编辑/etc/apt/sources.list配置源
 对于北京公网用户而言，经测试，最快的ubuntu镜像是http://mirrors.yun-idc.com/ubuntu/的镜像
+
 在终端中输入如下命令：
 `sudo vi /etc/apt/sources.list`
 
