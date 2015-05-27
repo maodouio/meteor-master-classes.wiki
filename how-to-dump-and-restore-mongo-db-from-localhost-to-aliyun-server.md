@@ -11,7 +11,7 @@
 * localhost
   - scp root@weike.maodou.io:/tmp/aabb/dump527.tar.gz .
   - tar zxvf dump527.tar.gz 
-  - mongorestore -h localhost:3001 --db meteor dump/meteor/
+  - mongorestore -h localhost:3001 --db meteor dump/maodouweike/
 
 * 注意，部署之后的 db 名字是 appname： maodouweike，不再是 meteor
 
