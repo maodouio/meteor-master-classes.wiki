@@ -6,7 +6,7 @@
 
 ## from server db to local db
 * server 
-  - mongodump -h 127.0.0.1 --port 27017 -d meteor
+  - mongodump -h 127.0.0.1 --port 27017 -d maodouweike
   - tar zcvf dump527.tar.gz dump/
 * localhost
   - scp root@weike.maodou.io:/tmp/aabb/dump527.tar.gz .
